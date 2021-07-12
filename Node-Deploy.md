@@ -12,7 +12,7 @@ git clone https://github.com/lacchain/besu-network
 cd besu-network/
 ```
 
-Now download Oracle's Java by going to [https://www.oracle.com/java/technologies/javase-jdk11-downloads.html](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) and selecting `Linux x64Debian Package`.
+Now download Oracle's Java by going to [https://www.oracle.com/java/technologies/javase-jdk11-downloads.html](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) and selecting `Linux x64 Compressed Archive`.
 
 Upload it to the remote server:
 ```
