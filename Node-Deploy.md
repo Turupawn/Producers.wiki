@@ -24,4 +24,30 @@ scp -i yourkey.pem jdk-11.0.11_linux-x64_bin.tar.gz forge@147.182.178.194:
 ```
 ssh -i yourkey.pem forge@147.182.178.194
 sudo mkdir -p /var/cache/oracle-jdk11-installer-local
+
+sudo ufw allow 60606/tcp
+sudo ufw allow 60606/udp
+sudo ufw allow 4545/tcp
+sudo ufw reload
+sudo ufw enable
+```
+
+# Back to local machine
+
+```
+cd besu-network
+cp inventory.example inventory
+nano inventory
+```
+
+Edit the following under the `[writer]` section:
+
+```
+[writer]
+147.182.178.194 node_ip=147.182.178.194 password=abc node_name=honduras-lac-node node_email=your@email
+```
+
+Back to your local terminal
+```
+ansible-playbook -i inventory --private-key=./yourkey.pem -u forge site-lacchain-writer.yml
 ```
