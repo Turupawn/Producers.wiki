@@ -16,7 +16,7 @@ Now download Oracle's Java by going to [https://www.oracle.com/java/technologies
 
 Upload it to the remote server:
 ```
-scp -i yourkey.pem jdk-11.0.11_linux-x64_bin.deb forge@147.182.178.194:
+scp -i yourkey.pem jdk-11.0.11_linux-x64_bin.tar.gz forge@147.182.178.194:
 ```
 
 # Remote machine setup
