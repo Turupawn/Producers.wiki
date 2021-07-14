@@ -1,5 +1,3 @@
-Oficial documentation [here](https://github.com/lacchain/besu-network/blob/master/DEPLOY_NODE.md).
-
 This guide is intended to deploy a Writer node on the LacChain blockchain without Orion support using `Ubuntu 10.04 LTS`. Keep in mind the IP used is `147.182.178.194` and the Orion password used is `abc` so change acordingly.
 
 Also, keep in mind in this guide we conect via ssh using a `.pem` file. So in order to convert your `.ppk` into a `.pem` file you will need to run something like `sudo puttygen private_key.ppk -O private-openssh -o yourkey.pem`.
@@ -78,3 +76,5 @@ ok: [147.182.178.194] => {
     "msg": "enode://YOUR ENODE HERE"
 }
 ```
+
+Take a look at the oficial documentation [here](https://github.com/lacchain/besu-network/blob/master/DEPLOY_NODE.md).
