@@ -1,4 +1,4 @@
-[Official documentation](https://github.com/lacchain/besu-network/blob/master/DEPLOY_NODE.md)
+Oficial documentation [here](https://github.com/lacchain/besu-network/blob/master/DEPLOY_NODE.md).
 
 This guide is intended to deploy a Writer node on the LacChain blockchain without Orion support using `Ubuntu 10.04 LTS`. Keep in mind the IP used is `147.182.178.194` and the Orion password used is `abc` so change acordingly.
 
