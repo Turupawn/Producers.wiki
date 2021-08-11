@@ -49,3 +49,7 @@ graphql-http-host="0.0.0.0"
 * Chain ID: `648529`
 * Currency Symbol: Vacío
 * Block Explorer URL: `https://explorer.lacchain.net`
+
+Documentacion
+
+https://github.com/lacchain/besu-pro-testnet/blob/master/DEPLOY_APPLICATIONS.md
