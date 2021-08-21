@@ -45,7 +45,7 @@ graphql-http-host="0.0.0.0"
 ```
 
 * Network Name: `Lacchain`
-* New RPC URL: `http://147.182.178.194:4545`
+* New RPC URL: `http://147.182.178.194`
 * Chain ID: `648529`
 * Currency Symbol: Vacío
 * Block Explorer URL: `https://explorer.lacchain.net`
