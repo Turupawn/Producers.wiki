@@ -1,4 +1,6 @@
-Una vez tengamos instalado [Metamask](https://metamask.io/) seleccionamos la opción `Custom RPC`.
+Primero instala la billetera [Metamask](https://metamask.io/) como extensión de Google Chrome.
+
+Ahora seleccionamos la opción `Custom RPC` en la selección de `network`.
 
 ![](https://raw.githubusercontent.com/Turupawn/Producers/master/custom_rpc.png)
 
