@@ -109,7 +109,7 @@ ok: [147.182.178.194] => {
 }
 ```
 
-## Implementar un reverse proxy para la conexión RPC
+## Setup a reverse proxy for the RPC commands
 
 Let's edit the Nginx configuration file..
 
