@@ -38,7 +38,39 @@ sudo apt update
 ```
 
 ## b. And open some ports
+`sudo nano /etc/nginx/conf.d/ssl.conf`
 
+```
+server {
+
+  listen 80;
+  listen [::]:80;
+  server_name 147.182.178.194;
+
+  location ^~ /ws {
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "upgrade";
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header Host localhost;
+      proxy_set_header X-NginX-Proxy true;
+      proxy_pass http://localhost:4545;
+  }
+
+  location / {
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "upgrade";
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header Host localhost;
+      proxy_set_header X-NginX-Proxy true;
+      proxy_pass http://localhost:4545;
+      proxy_set_header  Access-Control-Allow-Origin *;
+  }
+}
+```
 ```
 sudo ufw allow 60606/tcp
 sudo ufw allow 60606/udp
@@ -76,5 +108,47 @@ ok: [147.182.178.194] => {
     "msg": "enode://YOUR ENODE HERE"
 }
 ```
+
+## Implementar un reverse proxy para la conexión RPC
+
+Let's edit the Nginx configuration file..
+
+`sudo nano /etc/nginx/conf.d/ssl.conf`
+
+Let's modify as follows.
+
+```
+server {
+
+  listen 80;
+  listen [::]:80;
+  server_name 147.182.178.194;
+
+  location ^~ /ws {
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "upgrade";
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header Host localhost;
+      proxy_set_header X-NginX-Proxy true;
+      proxy_pass http://localhost:4545;
+  }
+
+  location / {
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "upgrade";
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header Host localhost;
+      proxy_set_header X-NginX-Proxy true;
+      proxy_pass http://localhost:4545;
+      proxy_set_header  Access-Control-Allow-Origin *;
+  }
+}
+```
+
+Now we can access the RPC commands via port 80 trough the Nginx reverse proxy.
 
 Take a look at the oficial documentation [here](https://github.com/lacchain/besu-network/blob/master/DEPLOY_NODE.md).
