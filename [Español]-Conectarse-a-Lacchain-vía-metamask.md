@@ -11,7 +11,7 @@ Observamos que aparece un forumulario
 Llenamos los campos del formulario de la siguiente manera:
 
 * Network Name: `Lacchain`
-* New RPC URL: `http://147.182.178.194`
+* New RPC URL: `https://node.comexahonduras.org`
 * Chain ID: `648529`
 * Currency Symbol: Vacío
 * Block Explorer URL: `https://explorer.lacchain.net`
