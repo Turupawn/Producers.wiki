@@ -1,8 +1,8 @@
-Accedemos a nuestro nodo ya sea por putty o via ssh
+Accedemos a nuestro nodo ya sea por putty o via ssh.
 
 `ssh -i yourkey.pem forge@147.182.178.194`
 
-Una vez dentro del servidor editamos el archivo de configuración de Lacchain
+Una vez dentro del servidor editamos el archivo de configuración de Lacchain.
 
 `sudo nano /root/lacchain/config.toml`
 
