@@ -34,16 +34,6 @@ server {
 }
 ```
 
-`sudo nano /root/lacchain/config.toml`
-
-```
-## Uncomment the following lines to allow RPC from remote locations (risky)
-host-whitelist=["*"]
-rpc-http-host="0.0.0.0"
-rpc-http-cors-origins=["*"]
-graphql-http-host="0.0.0.0"
-```
-
 * Network Name: `Lacchain`
 * New RPC URL: `http://147.182.178.194`
 * Chain ID: `648529`
